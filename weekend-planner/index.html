@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIBEPLAN // Sculpt Your Perfect Weekend in 3D</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-cozy">
+    <!-- Dynamic Mesh Background -->
+    <div class="mesh-bg">
+        <div class="mesh-orb orb1"></div>
+        <div class="mesh-orb orb2"></div>
+        <div class="mesh-orb orb3"></div>
+    </div>
+
+    <!-- Floating Navigation Bar -->
+    <nav class="nav-bar glass-nav">
+        <div class="nav-brand">
+            <div class="logo-3d">
+                <span class="logo-text">VP</span>
+            </div>
+            <h2>VIBE<span>PLAN</span></h2>
+        </div>
+        <div class="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#vibes-showcase">Explore Vibes</a>
+            <a href="#planner-sandbox">Interactive Planner</a>
+            <a href="#features">Features</a>
+        </div>
+        <div class="nav-actions">
+            <a href="#planner-sandbox" class="btn btn-nav-cta">Launch Sandbox</a>
+        </div>
+    </nav>
+
+    <!-- Main Website Container -->
+    <div class="website-wrapper">
+
+        <!-- 1. HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-tag">
+                    <span class="pulse-dot"></span> NEXT-GEN PLANNING
+                </div>
+                <h1 class="hero-title">SCULPT YOUR PERFECT WEEKEND IN <span class="neon-text">3D</span></h1>
+                <p class="hero-subtitle">
+                    Ditch boring lists. Choose your vibe, drag activities into our floating 3D schedule, and download your customized visual weekend roadmap instantly.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#planner-sandbox" class="btn btn-primary btn-large">
+                        <i class="fa-solid fa-gamepad"></i> Open Planner Sandbox
+                    </a>
+                    <a href="#vibes-showcase" class="btn btn-secondary btn-large">
+                        Explore Vibes
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat-item">
+                        <span class="stat-num">4+</span>
+                        <span class="stat-lbl">Premium Vibes</span>
+                    </div>
+                    <div class="hero-stat-item">
+                        <span class="stat-num">20+</span>
+                        <span class="stat-lbl">Curated Activities</span>
+                    </div>
+                    <div class="hero-stat-item">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-lbl">Interactive 3D</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Floating 3D Device Deck Illustration -->
+            <div class="hero-visual">
+                <div class="floating-3d-deck-wrapper">
+                    <div class="floating-card-stack">
+                        <div class="stack-card card-cozy">
+                            <img src="assets/cozy.png" alt="Cozy Vibe">
+                            <span class="stack-label"><i class="fa-solid fa-spa"></i> Cozy & Chill</span>
+                        </div>
+                        <div class="stack-card card-adventure">
+                            <img src="assets/adventure.png" alt="Adventure Vibe">
+                            <span class="stack-label"><i class="fa-solid fa-compass"></i> Wild Adventure</span>
+                        </div>
+                        <div class="stack-card card-creative">
+                            <img src="assets/creative.png" alt="Creative Vibe">
+                            <span class="stack-label"><i class="fa-solid fa-palette"></i> Creative Hub</span>
+                        </div>
+                        <div class="stack-card card-city">
+                            <img src="assets/city.png" alt="City Vibe">
+                            <span class="stack-label"><i class="fa-solid fa-glass-martini-alt"></i> City Lights</span>
+                        </div>
+                    </div>
+                    <div class="deck-shadow-3d"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. VIBES GRID SHOWCASE -->
+        <section id="vibes-showcase" class="vibes-showcase-section">
+            <div class="section-heading-block">
+                <span class="section-tag">01 // SELECT VIBES</span>
+                <h2 class="section-main-title">CHOOSE YOUR ATMOSPHERE</h2>
+                <p class="section-desc">Different weekends demand different energies. Toggle active modes to swap activities.</p>
+            </div>
+
+            <div class="vibes-grid">
+                <!-- Cozy -->
+                <div class="vibes-grid-card active-vibe" data-vibe="cozy">
+                    <div class="vibes-grid-inner">
+                        <div class="vibe-card-thumbnail">
+                            <img src="assets/cozy.png" alt="Cozy Vibe">
+                        </div>
+                        <div class="vibe-card-meta">
+                            <h3>Cozy & Chill</h3>
+                            <p>Soft lighting, gourmet coffee, ambient soundtracks, and deep comfort.</p>
+                            <span class="vibe-btn-select">Activate Vibe <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="vibe-border-glow"></div>
+                </div>
+
+                <!-- Adventure -->
+                <div class="vibes-grid-card" data-vibe="adventure">
+                    <div class="vibes-grid-inner">
+                        <div class="vibe-card-thumbnail">
+                            <img src="assets/adventure.png" alt="Adventure Vibe">
+                        </div>
+                        <div class="vibe-card-meta">
+                            <h3>Wild Adventure</h3>
+                            <p>Uncharted hiking trails, kayaking, mountain paths, and fresh wilderness.</p>
+                            <span class="vibe-btn-select">Activate Vibe <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="vibe-border-glow"></div>
+                </div>
+
+                <!-- Creative -->
+                <div class="vibes-grid-card" data-vibe="creative">
+                    <div class="vibes-grid-inner">
+                        <div class="vibe-card-thumbnail">
+                            <img src="assets/creative.png" alt="Creative Vibe">
+                        </div>
+                        <div class="vibe-card-meta">
+                            <h3>Creative Hub</h3>
+                            <p>Clay spinning pottery, canvas watercolors, terrariums, and coding mini-games.</p>
+                            <span class="vibe-btn-select">Activate Vibe <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="vibe-border-glow"></div>
+                </div>
+
+                <!-- City -->
+                <div class="vibes-grid-card" data-vibe="city">
+                    <div class="vibes-grid-inner">
+                        <div class="vibe-card-thumbnail">
+                            <img src="assets/city.png" alt="City Vibe">
+                        </div>
+                        <div class="vibe-card-meta">
+                            <h3>City Lights</h3>
+                            <p>Skyline cocktail lounges, basement jazz, neon arcade tournaments, and late galleries.</p>
+                            <span class="vibe-btn-select">Activate Vibe <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </div>
+                    <div class="vibe-border-glow"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. INTERACTIVE PLANNER SANDBOX -->
+        <section id="planner-sandbox" class="planner-sandbox-section">
+            <div class="section-heading-block">
+                <span class="section-tag">02 // PLAYGROUND</span>
+                <h2 class="section-main-title">BUILD YOUR SCHEDULE</h2>
+                <p class="section-desc">Drag premium activity cards directly into the 3D board, or use the "Add" button to target slots instantly.</p>
+            </div>
+
+            <!-- The Live Planner Workspace -->
+            <div class="workspace-card glass-workspace">
+                <div class="workspace-header">
+                    <div class="active-status-bar">
+                        <span class="glow-indicator"></span>
+                        <span class="vibe-name-display">Active Vibe: <strong id="current-vibe-name">Cozy & Chill</strong></span>
+                    </div>
+                    <div class="workspace-actions">
+                        <button id="btn-custom" class="btn btn-secondary">
+                            <i class="fa-solid fa-circle-plus"></i> Custom Activity
+                        </button>
+                        <button id="btn-export" class="btn btn-primary">
+                            <i class="fa-solid fa-paper-plane"></i> Export Plan
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Core Grid -->
+                <div class="workspace-grid">
+                    
+                    <!-- Left: Activity Carousel -->
+                    <div class="planner-left">
+                        <div class="panel-header">
+                            <h3>Activity Deck</h3>
+                            <span class="deck-tip">Drag cards or hover for 3D physics</span>
+                        </div>
+                        <div class="deck-perspective">
+                            <div id="activity-deck" class="activity-deck">
+                                <!-- Cards injected by JS -->
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Timeline Board -->
+                    <div class="planner-right">
+                        
+                        <!-- Metrics -->
+                        <div class="metrics-row">
+                            <div class="metric-card glass-tile">
+                                <div class="metric-icon glow-cyan"><i class="fa-solid fa-wallet"></i></div>
+                                <div class="metric-data">
+                                    <span class="metric-label">Estimated Cost</span>
+                                    <span class="metric-val" id="val-budget">$0.00</span>
+                                </div>
+                            </div>
+                            <div class="metric-card glass-tile">
+                                <div class="metric-icon glow-purple"><i class="fa-solid fa-clock"></i></div>
+                                <div class="metric-data">
+                                    <span class="metric-label">Planned Time</span>
+                                    <span class="metric-val" id="val-time">0 hrs</span>
+                                </div>
+                            </div>
+                            <div class="metric-card glass-tile">
+                                <div class="metric-icon glow-orange"><i class="fa-solid fa-bolt"></i></div>
+                                <div class="metric-data">
+                                    <span class="metric-label">Energy Level</span>
+                                    <span class="metric-val" id="val-energy">None</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 3D Board Wrapper -->
+                        <div class="board-3d-wrapper">
+                            <div class="board-control-row">
+                                <h4>3D Weekend Board</h4>
+                                <div class="board-perspective-toggle">
+                                    <button id="toggle-3d" class="btn btn-icon active" title="Toggle 3D View">
+                                        <i class="fa-solid fa-cube"></i> 3D
+                                    </button>
+                                    <button id="btn-clear" class="btn btn-danger-icon" title="Clear Plan">
+                                        <i class="fa-solid fa-trash-can"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Isometric Columns -->
+                            <div id="board-3d-container" class="board-3d-container mode-3d">
+                                
+                                <!-- Friday Column -->
+                                <div class="day-column" data-day="Friday">
+                                    <div class="day-header">
+                                        <span class="day-tag">FRI</span>
+                                        <span class="day-name">Friday Night</span>
+                                    </div>
+                                    <div class="slots-container">
+                                        <div class="slot-dropzone" data-slot="Friday-Night">
+                                            <div class="slot-label"><i class="fa-solid fa-moon"></i> Evening & Night</div>
+                                            <div class="slot-items"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Saturday Column -->
+                                <div class="day-column" data-day="Saturday">
+                                    <div class="day-header">
+                                        <span class="day-tag">SAT</span>
+                                        <span class="day-name">Saturday</span>
+                                    </div>
+                                    <div class="slots-container">
+                                        <div class="slot-dropzone" data-slot="Saturday-Morning">
+                                            <div class="slot-label"><i class="fa-solid fa-sun"></i> Morning</div>
+                                            <div class="slot-items"></div>
+                                        </div>
+                                        <div class="slot-dropzone" data-slot="Saturday-Afternoon">
+                                            <div class="slot-label"><i class="fa-solid fa-cloud-sun"></i> Afternoon</div>
+                                            <div class="slot-items"></div>
+                                        </div>
+                                        <div class="slot-dropzone" data-slot="Saturday-Night">
+                                            <div class="slot-label"><i class="fa-solid fa-moon"></i> Night</div>
+                                            <div class="slot-items"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Sunday Column -->
+                                <div class="day-column" data-day="Sunday">
+                                    <div class="day-header">
+                                        <span class="day-tag">SUN</span>
+                                        <span class="day-name">Sunday</span>
+                                    </div>
+                                    <div class="slots-container">
+                                        <div class="slot-dropzone" data-slot="Sunday-Morning">
+                                            <div class="slot-label"><i class="fa-solid fa-sun"></i> Morning</div>
+                                            <div class="slot-items"></div>
+                                        </div>
+                                        <div class="slot-dropzone" data-slot="Sunday-Afternoon">
+                                            <div class="slot-label"><i class="fa-solid fa-cloud-sun"></i> Afternoon</div>
+                                            <div class="slot-items"></div>
+                                        </div>
+                                        <div class="slot-dropzone" data-slot="Sunday-Night">
+                                            <div class="slot-label"><i class="fa-solid fa-moon"></i> Night</div>
+                                            <div class="slot-items"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Budget Tracker -->
+                        <div class="budget-tracker-panel glass-tile">
+                            <h3>Planning Constraints</h3>
+                            <div class="slider-group">
+                                <div class="slider-label-row">
+                                    <span>Max Budget Target</span>
+                                    <span id="label-max-budget">$300</span>
+                                </div>
+                                <input type="range" id="slider-budget" min="50" max="1000" step="50" value="300" class="custom-range">
+                            </div>
+                            <div class="budget-progress-bar-container">
+                                <div id="budget-progress-fill" class="budget-progress-fill"></div>
+                                <span id="budget-warning-text" class="warning-text">Budget exceeded!</span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. PREMIUM FEATURES GRID -->
+        <section id="features" class="features-section">
+            <div class="section-heading-block">
+                <span class="section-tag">03 // ADVANTAGES</span>
+                <h2 class="section-main-title">ENGINEERED FOR VISUALS</h2>
+                <p class="section-desc">We combine elegant layouts with modern hardware-accelerated 3D effects to deliver a gorgeous interface.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass-tile">
+                    <div class="feature-icon glow-cyan"><i class="fa-solid fa-cube"></i></div>
+                    <h3>CSS 3D Perspective</h3>
+                    <p>Uses GPU-accelerated spatial transforms to rotate cards and tilt the entire planning dashboard in response to viewport angles.</p>
+                </div>
+                <div class="feature-card glass-tile">
+                    <div class="feature-icon glow-purple"><i class="fa-solid fa-circle-nodes"></i></div>
+                    <h3>Interactive Physics</h3>
+                    <p>Every activity card uses trigonometric calculations to tilt realistically based on custom cursors and click locations.</p>
+                </div>
+                <div class="feature-card glass-tile">
+                    <div class="feature-icon glow-orange"><i class="fa-solid fa-sliders"></i></div>
+                    <h3>Visual Constraints</h3>
+                    <p>Real-time budget gauges and average energy mapping keep your plans within target levels visually, updating in milliseconds.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="app-footer">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo-3d">
+                        <span class="logo-text">VP</span>
+                    </div>
+                    <h2>VIBE<span>PLAN</span></h2>
+                </div>
+                <p>Sculpting the line between aesthetics and productivity.</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 VIBEPLAN. All rights reserved. Designed with pure CSS 3D.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-dribbble"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Modal: Add To Slot Choice (Touch Screens / Mobile alternative) -->
+    <div id="slot-modal" class="modal-overlay">
+        <div class="modal-card glass-modal">
+            <div class="modal-header">
+                <h2>Choose Time Slot</h2>
+                <button id="close-slot-modal" class="btn-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Assign <strong id="modal-activity-title">Activity</strong> to your weekend:</p>
+                <div class="slot-selector-grid">
+                    <button class="btn-slot-select" data-select="Friday-Night">Friday Night</button>
+                    <div class="divider-text">Saturday</div>
+                    <div class="day-buttons">
+                        <button class="btn-slot-select" data-select="Saturday-Morning">Morning</button>
+                        <button class="btn-slot-select" data-select="Saturday-Afternoon">Afternoon</button>
+                        <button class="btn-slot-select" data-select="Saturday-Night">Night</button>
+                    </div>
+                    <div class="divider-text">Sunday</div>
+                    <div class="day-buttons">
+                        <button class="btn-slot-select" data-select="Sunday-Morning">Morning</button>
+                        <button class="btn-slot-select" data-select="Sunday-Afternoon">Afternoon</button>
+                        <button class="btn-slot-select" data-select="Sunday-Night">Night</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Custom Activity Creator -->
+    <div id="custom-modal" class="modal-overlay">
+        <div class="modal-card glass-modal">
+            <div class="modal-header">
+                <h2>Create Custom Activity</h2>
+                <button id="close-custom-modal" class="btn-close">&times;</button>
+            </div>
+            <form id="custom-activity-form" class="modal-body">
+                <div class="form-group">
+                    <label for="custom-title">Activity Title</label>
+                    <input type="text" id="custom-title" required placeholder="e.g. Sunset Kayaking">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="custom-cost">Cost ($)</label>
+                        <input type="number" id="custom-cost" min="0" required value="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="custom-duration">Duration (hours)</label>
+                        <input type="number" id="custom-duration" min="0.5" step="0.5" required value="2">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="custom-vibe">Vibe Category</label>
+                        <select id="custom-vibe">
+                            <option value="cozy">Cozy & Chill</option>
+                            <option value="adventure">Wild Adventure</option>
+                            <option value="creative">Creative Hub</option>
+                            <option value="city">City Lights</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="custom-icon">Select Icon</label>
+                        <select id="custom-icon">
+                            <option value="fa-mug-hot">☕ Coffee/Warmth</option>
+                            <option value="fa-compass">🧭 Compass</option>
+                            <option value="fa-palette">🎨 Paintbrush</option>
+                            <option value="fa-glass-martini-alt">🍸 Cocktail</option>
+                            <option value="fa-campground">⛺ Camping</option>
+                            <option value="fa-gamepad">🎮 Gaming</option>
+                            <option value="fa-camera">📷 Camera</option>
+                            <option value="fa-bicycle">🚲 Cycling</option>
+                            <option value="fa-music">🎵 Music</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="custom-desc">Short Description</label>
+                    <input type="text" id="custom-desc" placeholder="Brief note..." maxlength="60">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" id="btn-cancel-custom" class="btn btn-secondary">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Create & Add</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal: Share/Export Modal -->
+    <div id="export-modal" class="modal-overlay">
+        <div class="modal-card glass-modal">
+            <div class="modal-header">
+                <h2>Your Weekend Summary</h2>
+                <button id="close-export-modal" class="btn-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Here is your generated weekend plan schedule. Copy this text or share it!</p>
+                <div class="summary-container" id="summary-text-box">
+                    <!-- Dynamic summary goes here -->
+                </div>
+                <div class="export-actions">
+                    <button id="btn-copy-summary" class="btn btn-primary">
+                        <i class="fa-solid fa-copy"></i> Copy to Clipboard
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom App JS -->
+    <script src="app.js"></script>
+</body>
+</html>
